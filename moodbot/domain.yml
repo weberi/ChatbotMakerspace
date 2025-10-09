@@ -10,8 +10,8 @@ intents:
   - bot_challenge
   - tell_name
 
-  entities:
-    - name
+entities:
+  - name
 
 slots:
   name:
