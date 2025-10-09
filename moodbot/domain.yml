@@ -24,6 +24,41 @@ slots:
 
 responses:
   utter_greet:
+    - text: "Hey {name}! How are you?"
+
+  utter_cheer_up:
+    - text: "I'm a chatbot that cheers people up {name}. Here is something to cheer you up. Keep your head up!"
+      image: "https://i.imgur.com/iPa8HCj.jpeg"
+
+  utter_go_walk:
+    - text: "So, {name}, why don't you just go out for a walk?"
+    - text: "A little fresh air might do you some good, right? How about a walk, {name}?"
+
+  utter_did_that_help:
+    - text: "Did that help you a little bit?"
+    - text: "Might this cheer you up {name}?"
+
+  utter_goodbye:
+    - text: "Goodbye {name}. I'm here for you! See you soon!"
+    - text: "Goodbye {name}. Come back whenever you need a chat. See you!"
+
+  utter_iamabot:
+    - text: "I am a bot, powered by Rasa."
+
+  utter_happy:
+    - text: "Great {name}! Share your happiness with the world!"
+
+  utter_ask_name:
+    - text: "Hi, what's your name?"
+
+  utter_ask_sports:
+    - text: "{name} do you like to do sports?"
+
+  utter_default:
+    - text: "Sorry, I didn't get that, can you rephrase?"
+
+responses:
+  utter_greet:
   - text: "Hey! How are you?"
 
   utter_cheer_up:
