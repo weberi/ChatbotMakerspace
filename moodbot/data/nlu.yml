@@ -91,10 +91,19 @@ nlu:
     - am I talking to a human?
 
 - intent: tell_name
-  examples: |
-  - that`s me [Peter] (name)
-  - It`s me [George] (name)
-  - Call me [James] (name)
-  - I am [Kerstin] (name)
-  - My name is [Zoe] (name)
-  - [jack] (name)
+    examples: |
+      - I am [Marco](name)
+      - Call me [Patrick](name)
+      - It's [Aline](name)
+      - I'm [Irene](name)
+      - My name is [Marco](name)
+      - People call me [Marco](name)
+      - I am called [Donald](name)
+      - [Jennifer](name)
+      - They call me [Eugene](name)
+      - Call me [Max](name)
+      - My friends call me [Winni](name)
+      - [Hanna](name)
+      - [Sarah](name)
+      - [Tim](name)
+      - [John](name)
