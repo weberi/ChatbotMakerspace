@@ -13,6 +13,15 @@ intents:
   entities:
     - name
 
+slots:
+  name:
+    type: text
+    initial_value: "my friend"
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: name
+
 responses:
   utter_greet:
   - text: "Hey! How are you?"
