@@ -57,8 +57,6 @@ responses:
   utter_default:
     - text: "Sorry, I didn't get that, can you rephrase?"
 
-  utter_iamabot:
-  - text: "I am a bot, powered by Rasa."
 
 session_config:
   session_expiration_time: 60
