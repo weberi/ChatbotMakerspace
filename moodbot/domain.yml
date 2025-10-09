@@ -57,7 +57,6 @@ responses:
   utter_default:
     - text: "Sorry, I didn't get that, can you rephrase?"
 
-responses:
   utter_greet:
   - text: "Hey! How are you?"
 
