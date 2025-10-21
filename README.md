@@ -36,7 +36,30 @@ The following HTML code is a basic setup for a chatbot interface. Replace https:
     <script src="https://cdn.statically.io/gh/weberi/chatroom/master/dist/Chatroom.js"></script>
     <script type="text/javascript">
     var chatroom = new window.Chatroom({
-        host: "https://your-codespace-url-5005.preview.app.github.dev",   
+        host: "<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="https://cdn.statically.io/gh/weberi/chatroom/master/dist/Chatroom.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.statically.io/gh/weberi/chatroom/master/index.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.statically.io/gh/weberi/chatroom/master/themes/theme2.css" />
+</head>
+<body>
+    <div class="chat-container"></div>
+    <script src="https://cdn.statically.io/gh/weberi/chatroom/master/dist/Chatroom.js"></script>
+    <script type="text/javascript">
+    var chatroom = new window.Chatroom({
+        host: "https://supreme-fortnight-v6jq669p9wxg3p7r4-5005.app.github.dev/chatroom.html",   
+        title: "Chat with a bot",
+        container: document.querySelector(".chat-container"),
+        welcomeMessage: "Nice to meet you.",
+        speechRecognition: "en-US",
+        voiceLang: "en-US"
+    });
+    chatroom.openChat();
+    </script>
+</body>
+</html>",   
         title: "Chat with a bot",
         container: document.querySelector(".chat-container"),
         welcomeMessage: "Nice to meet you.",
